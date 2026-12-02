@@ -9,7 +9,7 @@ nc='\033[0m'
 
 printf "${col_yellow}Ejecutando script ...${nc}\n"
 
-# COMPROBACIÓN DE LA INSTALACIÓN DEL SCRIPT
+# COMPROBACIÓN DE LA INSTALACIÓN DEL SCRIPT.
 if [ ! -e "/usr/local/bin/reducir" ]; then
         printf "${col_red}No existe el enlace simbólico, así que lo creo.${nc}\n"
         sudo ln -s "$PWD/reducir.sh" /usr/local/bin/reducir
